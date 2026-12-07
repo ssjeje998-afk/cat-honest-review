@@ -10,7 +10,8 @@ Bounty: [One Line Only: Your Cat's Honest Review of You](https://make.fun/c/u-kr
 
 ## Run
 
-`main.ts` runs on Node with the standard library only. It writes the one-line review above to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). The line is 107 characters, inside the at-most-120 gate, with no trailing newline.
+`main.ts` runs on Node with the standard library only. It writes the one-line review above to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+The line is 107 characters, inside the at-most-120 gate, with no trailing newline.
 
 ## License
 
